@@ -1,0 +1,6 @@
+{
+  "name": "Daily Needs - Grocery Shopping App",
+  "description": "Premium Android grocery shopping application for Daily Needs with fresh produce, dairy, snacks, and fast delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
