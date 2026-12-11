@@ -1,6 +1,6 @@
 {
-  "name": "Daily Needs - Grocery Shopping App",
-  "description": "Premium Android grocery shopping application for Daily Needs with fresh produce, dairy, snacks, and fast delivery.",
+  "name": "Daily Needs Customer App",
+  "description": "Native Android grocery shopping application built with Kotlin and Jetpack Compose.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }
